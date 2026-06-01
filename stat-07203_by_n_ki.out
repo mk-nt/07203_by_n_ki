@@ -1,0 +1,16 @@
+Repository already exists, pulling latest changes...
+M	07203_by_n_ki_run_1.trees
+M	07203_by_n_ki_run_2.trees
+M	mcmcmc.Rev
+Your branch and 'origin/main' have diverged,
+and have 9 and 1 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+Unknown user setting with key 'collapseSampledAncestors'.
+Timestamp:	2025	283	44224
+Reading run:	7203_by_n_ki_run_1
+   Error:	Could not read file named "7203_by_n_ki_run_1.trees" in directory named "" because neither the directory nor the file exist
+   Error:	Problem processing line 47 in file "ppsim_by_n_ki.Rev"
+RevBayes job terminated at 1760095024.
+[main 1146d7b] Simulate datasets from posterior
+ 1 file changed, 13 insertions(+)
+ create mode 100644 sim-07203_by_n_ki.out
